@@ -70,9 +70,9 @@ def main(yaml_default, yaml_device, yaml_file, var_type):
             key_list.update(yaml_default['vars'])
         if is_valid(yaml_device, 'vars'):
             key_list.update(yaml_device['vars'])
-        if is_valid(yaml_device, var_type):
-            key_list.update(yaml_device[get_var_phrase(var_type)])
         if is_valid(yaml_default, var_type):
             key_list.update(yaml_default[get_var_phrase(var_type)])
+        if is_valid(yaml_device, var_type):
+            key_list.update(yaml_device[get_var_phrase(var_type)])
 
     return key_list
